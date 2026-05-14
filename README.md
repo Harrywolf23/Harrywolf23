@@ -9,6 +9,11 @@ UT Austin student building at the intersection of software, finance, and AI eval
 - **Model evaluation:** strong fit for tasks that require checking an AI answer for correctness, explaining errors, writing rubrics, and improving responses.
 - **Clear communication:** one-on-one tutoring experience in coding and English, plus research/reporting work in finance settings.
 
+## Live Projects
+
+- [All in Tutoring](https://allintutoring.org) - Responsive tutoring and test-prep website for K-12 students and families. Source: [allintutoring](https://github.com/Harrywolf23/allintutoring).
+- [The College Closet](https://thecollegecloset.com) - Live web project for The College Closet. Source repository is private.
+
 ## Selected Work
 
 - **Staymindful.org app and web project** - Built a teen mental health website and app using Next.js, TypeScript, JavaScript, and Python; helped scale the platform to 5,400+ downloads across 28 countries with a 4.9 App Store rating.
